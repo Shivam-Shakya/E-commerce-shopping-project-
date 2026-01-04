@@ -1,0 +1,113 @@
+.tranding_feature {
+  display: flex;
+  width: 100%;
+  gap: 10px;
+  margin-top: 60px;
+  margin-bottom: 30px;
+  padding: 0px 15px;
+  flex-wrap: wrap;
+}
+
+.tranding_feature_left {
+  width: 49.2%;
+  position: relative;
+  overflow: hidden;
+  border-radius: 10px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease;
+}
+
+.tranding_feature_left:hover {
+  transform: translateY(-5px);
+}
+
+.tranding_feature_left img {
+  width: 100%;
+  height: 300px;
+  object-fit: cover;
+  transition: transform 0.3s ease;
+}
+
+.tranding_feature_left:hover img {
+  transform: scale(1.05);
+}
+
+.tranding_feature_right {
+  width: 50%;
+  position: relative;
+  overflow: hidden;
+  border-radius: 10px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease;
+}
+
+.tranding_feature_right:hover {
+  transform: translateY(-5px);
+}
+
+.tranding_feature_right img {
+  width: 100%;
+  height: 300px;
+  object-fit: cover;
+  transition: transform 0.3s ease;
+}
+
+.tranding_feature_right:hover img {
+  transform: scale(1.05);
+}
+
+/* Tablet responsive */
+@media (max-width: 1024px) {
+  .tranding_feature {
+    gap: 8px;
+    padding: 0px 10px;
+    margin-top: 50px;
+    margin-bottom: 25px;
+  }
+
+  .tranding_feature_left,
+  .tranding_feature_right {
+    width: 48%;
+  }
+
+  .tranding_feature_left img,
+  .tranding_feature_right img {
+    height: 250px;
+  }
+}
+
+/* Mobile responsive */
+@media (max-width: 768px) {
+  .tranding_feature {
+    flex-direction: column;
+    gap: 15px;
+    padding: 0px 20px;
+    margin-top: 40px;
+    margin-bottom: 20px;
+  }
+
+  .tranding_feature_left,
+  .tranding_feature_right {
+    width: 100%;
+  }
+
+  .tranding_feature_left img,
+  .tranding_feature_right img {
+    height: 200px;
+  }
+}
+
+/* Small mobile responsive */
+@media (max-width: 480px) {
+  .tranding_feature {
+    padding: 0px 10px;
+    gap: 10px;
+    margin-top: 30px;
+    margin-bottom: 15px;
+  }
+
+  .tranding_feature_left img,
+  .tranding_feature_right img {
+    height: 150px;
+  }
+}

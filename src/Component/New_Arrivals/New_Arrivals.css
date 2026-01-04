@@ -1,0 +1,168 @@
+.slider-img {
+    height: auto;
+    width: 100%;
+    border-radius: 10px;
+    margin-bottom: 10px;
+    position: relative;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease;
+    cursor: pointer;
+}
+
+.slider-img:hover {
+    transform: translateY(-5px);
+}
+
+.Swiper {
+    margin: 0px 20px;
+}
+
+.price-mrp {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    margin-bottom: 10px;
+    margin-top: 20px;
+    font-family: 'Roboto', sans-serif;
+    font-weight: 500;
+    font-size: 16px;
+}
+
+.price-mrp .price {
+    text-decoration: line-through;
+    color: grey;
+    font-weight: 400;
+    font-size: 14px;
+}
+
+.price-mrp .mrp {
+    color: orange;
+    font-weight: 600;
+    font-size: 16px;
+}
+
+.name-discount {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    margin-bottom: 10px;
+    position: absolute;
+    top: 0px;
+    left: 0px;
+    z-index: 2;
+}
+
+.name-discount .name {
+    background-color: orange;
+    color: white;
+    padding: 5px 10px;
+    font-size: 16px;
+    font-weight: 600;
+    width: fit-content;
+    margin-bottom: 5px;
+    font-family: 'Roboto', sans-serif;
+    border-radius: 0 5px 5px 0;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+}
+
+.name-discount .discount {
+    background-color: green;
+    color: white;
+    padding: 5px 10px;
+    font-size: 16px;
+    font-weight: 600;
+    width: fit-content;
+    font-family: 'Roboto', sans-serif;
+    border-radius: 0 5px 5px 0;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+}
+
+/* Tablet responsive */
+@media (max-width: 1024px) {
+    .Swiper {
+        margin: 0px 15px;
+    }
+
+    .price-mrp {
+        font-size: 15px;
+        margin-top: 15px;
+    }
+
+    .price-mrp .price {
+        font-size: 13px;
+    }
+
+    .price-mrp .mrp {
+        font-size: 15px;
+    }
+
+    .name-discount .name,
+    .name-discount .discount {
+        font-size: 14px;
+        padding: 4px 8px;
+    }
+}
+
+/* Mobile responsive */
+@media (max-width: 768px) {
+    .Swiper {
+        margin: 0px 10px;
+    }
+
+    .slider-img {
+        height: 200px;
+        object-fit: cover;
+    }
+
+    .price-mrp {
+        font-size: 14px;
+        margin-top: 15px;
+        gap: 8px;
+    }
+
+    .price-mrp .price {
+        font-size: 12px;
+    }
+
+    .price-mrp .mrp {
+        font-size: 14px;
+    }
+
+    .name-discount .name,
+    .name-discount .discount {
+        font-size: 12px;
+        padding: 3px 6px;
+    }
+}
+
+/* Small mobile responsive */
+@media (max-width: 480px) {
+    .Swiper {
+        margin: 0px 5px;
+    }
+
+    .slider-img {
+        height: 150px;
+        margin-bottom: 8px;
+    }
+
+    .price-mrp {
+        font-size: 12px;
+        margin-top: 10px;
+        gap: 5px;
+    }
+
+    .price-mrp .price {
+        font-size: 11px;
+    }
+
+    .price-mrp .mrp {
+        font-size: 12px;
+    }
+
+    .name-discount .name,
+    .name-discount .discount {
+        font-size: 10px;
+        padding: 2px 5px;
+    }
+}

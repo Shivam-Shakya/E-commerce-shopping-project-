@@ -1,0 +1,138 @@
+.Tranding-Heading {
+  text-align: center;
+  margin: 50px 0px 20px 0px;
+  font-size: 30px;
+  font-weight: 600;
+  color: #333;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.tranding-collection {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 20px;
+  padding: 0 20px;
+}
+
+.tranding-collection div {
+  margin: 50px 0px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  flex: 1;
+  max-width: 300px;
+  text-align: center;
+}
+
+.tranding-collection img {
+  object-fit: cover;
+  width: 100%;
+  height: 250px;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: all 0.3s ease-in-out;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.tranding-collection img:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+}
+
+.tranding-collection h3 {
+  margin-top: 15px;
+  font-size: 18px;
+  font-weight: 500;
+  color: #333;
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+.tranding-collection h3:hover {
+  color: orange;
+  transform: scale(1.05);
+}
+
+/* Tablet responsive */
+@media (max-width: 1024px) {
+  .Tranding-Heading {
+    font-size: 28px;
+    margin: 40px 0px 15px 0px;
+  }
+
+  .tranding-collection {
+    gap: 15px;
+    padding: 0 15px;
+  }
+
+  .tranding-collection div {
+    margin: 30px 0px;
+    max-width: 250px;
+  }
+
+  .tranding-collection img {
+    height: 220px;
+  }
+
+  .tranding-collection h3 {
+    font-size: 16px;
+  }
+}
+
+/* Mobile responsive */
+@media (max-width: 768px) {
+  .Tranding-Heading {
+    font-size: 24px;
+    margin: 30px 0px 15px 0px;
+  }
+
+  .tranding-collection {
+    flex-direction: column;
+    gap: 20px;
+    padding: 0 10px;
+  }
+
+  .tranding-collection div {
+    margin: 20px 0px;
+    max-width: 100%;
+  }
+
+  .tranding-collection img {
+    height: 200px;
+    width: 80%;
+  }
+
+  .tranding-collection h3 {
+    font-size: 16px;
+  }
+}
+
+/* Small mobile responsive */
+@media (max-width: 480px) {
+  .Tranding-Heading {
+    font-size: 20px;
+    margin: 20px 0px 10px 0px;
+  }
+
+  .tranding-collection {
+    padding: 0 5px;
+    gap: 15px;
+  }
+
+  .tranding-collection div {
+    margin: 15px 0px;
+  }
+
+  .tranding-collection img {
+    height: 150px;
+    width: 90%;
+  }
+
+  .tranding-collection h3 {
+    font-size: 14px;
+    margin-top: 10px;
+  }
+}

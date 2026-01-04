@@ -1,0 +1,90 @@
+.header-menu {
+  width: 100%;
+}
+
+.header-menu ul {
+  display: flex;
+  background-color: rgb(245, 247, 247);
+  justify-content: space-between;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.header-menu ul li {
+  font-size: 16px;
+  margin: 0 10px;
+  cursor: pointer;
+  position: relative;
+  padding: 20px 0;
+}
+
+.header-menu ul li a {
+  text-decoration: none;
+  color: #333;
+  display: block;
+  text-transform: uppercase;
+}
+
+.header-menu ul li a:hover {
+  color: orange;
+  border-bottom: 2px solid orange;
+  transition: all 0.3s ease;
+  width: fit-content;
+  /* transform: scale(1.05); */
+}
+
+.header-submenu {
+  display: none;
+
+}
+
+
+ul li:hover .header-submenu {
+  position: absolute;
+  top: 60px;
+  left: -61px;
+  background-color: white;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+  z-index: 1000;
+  display: block;
+}
+
+/* ul li:hover .Lehnga-Choli {
+  left: -150px;
+}
+
+ul li:hover .Salwar-Kameez {
+  left: -306px;
+}
+
+ul li:hover .Gowns {
+  left: -469px;
+} */
+
+.header-submenu ul {
+  flex-direction: column;
+  width: 220px;
+  padding: 10px 0;
+  margin: 0;
+  border-radius: 4px;
+  display: block;
+  background-color: white;
+}
+
+.header-submenu ul li {
+  font-size: 14px;
+  padding: 10px 20px;
+  margin: 0;
+}
+
+.header-submenu ul li a {
+  color: #333;
+  text-transform: none;
+}
+
+.submenu-container {
+  display: flex;
+  width: 100%;
+}
+

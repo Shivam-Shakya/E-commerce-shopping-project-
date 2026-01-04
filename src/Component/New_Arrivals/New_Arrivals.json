@@ -1,0 +1,111 @@
+[
+  {
+    "id":1,
+    "image":"https://www.ethnicplus.in/cdn/shop/files/SLS-MJL-DLH3-1181-B_2_400x.jpg?v=1758977709",
+    "discount":"20% OFF",
+    "name":"New",
+    "price":"₹ 57,499.00 INR",
+    "mrp":"₹ 22,999.00 INR",
+    "about":"Beautiful Hot Pink Sequins Silk Bridal Lehenga Choli With Double Dupatta"
+  },
+  {
+    "id":2,
+    "image":"https://www.ethnicplus.in/cdn/shop/files/SLS-MJL-DLH3-1181-A_2_400x.jpg?v=1758975976",
+    "discount":"20% OFF",
+    "name":"New",
+    "price":"₹ 57,499.00 INR",
+    "mrp":"₹ 22,999.00 INR",
+    "about":"Attractive Red Embroidered Silk Bridal Lehenga Choli With Double Dupatta"
+
+  },
+  {
+    "id":3,
+    "image":"https://www.ethnicplus.in/cdn/shop/files/SLS-MJL-DLH3-1146-C_2_400x.jpg?v=1758974623",
+    "discount":"20% OFF",
+    "name":"New",
+    "price":"₹ 57,499.00 INR",
+    "mrp":"₹ 22,999.00 INR",
+    "about":"Pretty Red Sequins Silk Bridal Wear Lehenga Choli With Double Dupatta"
+  },
+  {
+    "id":4,
+    "image":"https://www.ethnicplus.in/cdn/shop/files/SLS-MJL-DLH3-1146-B_3_400x.jpg?v=1758973379",
+    "discount":"20% OFF",
+    "name":"New",
+    "price":"₹ 57,499.00 INR",
+    "mrp":"₹ 22,999.00 INR",
+    "about":"Rich Off-White Pearl Work Silk Bridal Lehenga Choli With Double Dupatta"
+  },
+  {
+    "id":5,
+    "image":"https://www.ethnicplus.in/cdn/shop/files/SLS-MJL-DLH3-1146-A_2_400x.jpg?v=1758971407",
+    "discount":"20% OFF",
+    "name":"New",
+    "price":"₹ 57,499.00 INR",
+    "mrp":"₹₹ 22,999.00 INR",
+    "about":"Charming Pink Thread Work Silk Bridal Wear Lehenga Choli With Double Dupatta"
+  },
+  {
+    "id":6,
+    "image":"https://www.ethnicplus.in/cdn/shop/files/ZCL-7027-Black-saree_2_400x.png?v=1758892436",
+    "discount":"20% OFF",
+    "name":"New",
+    "price":"₹ 4,849.00 INR",
+    "mrp":"₹ 1,949.00 INR",
+    "about":"Outstanding Black Floral Printed Organza Reception Wear Saree With Blouse"
+  },
+  {
+    "id":7,
+    "image":"https://www.ethnicplus.in/cdn/shop/files/ZCL-7026-Gree-1_4_400x.png?v=1758889662",
+    "discount":"20% OFF",
+    "name":"New",
+    "price":"₹ 4,849.00 INR",
+    "mrp":"₹ 1,949.00 INR",
+    "about":"Tantalizing Green Floral Printed Organza Traditional Saree With Blouse"
+  },
+  {
+    "id":8,
+    "image":"https://www.ethnicplus.in/cdn/shop/files/ZCL-7026-White-1_2_400x.png?v=1758887856",
+    "discount":"20% OFF",
+    "name":"New",
+    "price":"₹ 4,849.00 INR",
+    "mrp":"₹ 1,949.00 INR",
+    "about":"Beautiful Off White Floral Printed Organza Festival Wear Saree With Blouse"
+  },
+  {
+    "id":9,
+    "image":"https://www.ethnicplus.in/cdn/shop/files/SLS-MJL-DLH1-1142-E_2_400x.jpg?v=1758886168",
+    "discount":"20% OFF",
+    "name":"New",
+    "price":"₹ 54,149.00 INR",
+    "mrp":"₹ 21,649.00 INR",
+    "about":"Beautiful Hot Pink Sequins Silk Bridal Lehenga Choli With Double Dupatta"
+  },
+  {
+    "id":10,
+    "image":"https://www.ethnicplus.in/cdn/shop/files/SLS-MJL-DLH1-1142-D_2_400x.jpg?v=1758883993",
+    "discount":"20% OFF",
+    "name":"New",
+    "price":"₹ 54,149.00 INR",
+    "mrp":"₹ 21,649.00 INR",
+    "about":"Lovely Purple Pearl Work Silk Bridal Wear Lehenga Choli With Double Dupatta"
+  },
+  {
+    "id":11,
+    "image":"https://www.ethnicplus.in/cdn/shop/files/SLS-MJL-DLH1-1142-C_2_400x.jpg?v=1758882578",
+    "discount":"20% OFF",
+    "name":"New",
+    "price":"₹ 54,149.00 INR",
+    "mrp":"₹ 21,649.00 INR",
+    "about":"Precious Off-White Thread Work Silk Bridal Lehenga Choli With Double Dupatta"
+  },
+  {
+    "id":12,
+    "image":"https://www.ethnicplus.in/cdn/shop/files/SLS-MJL-DLH1-1142-B_2_400x.jpg?v=1758881026",
+    "discount":"20% OFF",
+    "name":"New",
+    "price":"₹ 54,149.00 INR",
+    "mrp":"₹ 21,649.00 INR",
+    "about":"Mesmerizing Red Zari Work Silk Bridal Lehenga Choli With Double Dupatta"
+  }
+]

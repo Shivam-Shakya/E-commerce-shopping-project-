@@ -1,0 +1,407 @@
+{
+  "trending": {
+    "status": "success",
+    "items": [
+      {
+        "id": 5001,
+        "image": "https://www.ethnicplus.in/cdn/shop/files/zcl-6018_7_400x.jpg?v=1755467984",
+        "discount": "-60%",
+        "price": "₹ 7,249.00 INR",
+        "mrp": "₹ 2,899.00 INR",
+        "about": "Kiara Advani Inspired White Embroidered Georgette Bridal Lehenga Choli"
+      },
+      {
+        "id": 5002, 
+        "image": "https://www.ethnicplus.in/cdn/shop/files/1005-4_400x.jpg?v=1755402188",
+        "discount": "-45%",
+        "price": "₹ 4,849.00 INR",
+        "mrp": "₹ 2,649.00 INR",
+        "about": "Sabyasachi Black Floral Organza Party Wear Saree"
+      },
+      {
+        "id": 5003,
+        "image": "https://www.ethnicplus.in/cdn/shop/files/ZCL-7027-Black-saree_2_400x.png",
+        "discount": "-60%",
+        "price": "₹ 4,849.00 INR",
+        "mrp": "₹ 1,949.00 INR",
+        "about": "Black Floral Printed Organza Reception Wear Saree"
+      },
+      {
+        "id": 5004,
+        "image": "https://www.ethnicplus.in/cdn/shop/files/ZCL-7026-Gree-1_4_400x.png",
+        "discount": "-60%",
+        "price": "₹ 4,849.00 INR",
+        "mrp": "₹ 1,949.00 INR",
+        "about": "Green Floral Printed Organza Traditional Saree"
+      },
+      {
+        "id": 5005,
+        "image": "https://www.ethnicplus.in/cdn/shop/files/1440LUVMAIN1_400x.jpg?v=1755497058",
+        "discount": "-60%",
+        "price": "₹ 5,859.00 INR",
+        "mrp": "₹ 2,349.00 INR",
+        "about": "Stunning Lilac Organza Sequins Traditional Lehenga Choli With Dupatta"
+      },
+      {
+        "id": 5006,
+        "image": "https://www.ethnicplus.in/cdn/shop/files/KA-1166Maroon-2_400x.jpg?v=1755504990",
+        "discount": "-60%",
+        "price": "₹ 4,350.00 INR",
+        "mrp": "₹ 1,749.00 INR",
+        "about": "Fabulous Red Chinon Sequins Work Function Wear Gown With Dupatta"
+      },
+      {
+        "id": 5007,
+        "image": "https://www.ethnicplus.in/cdn/shop/files/IMG_0918_400x.jpg?v=1755497274",
+        "discount": "-60%",
+        "price": "₹ 4,850.00 INR",
+        "mrp": "₹ 1,949.00 INR",
+        "about": "Delicate Green Georgette Lakhnavi Work Festival Wear Anarkali Suit"
+      },
+      {
+        "id": 5008,
+        "image": "https://www.ethnicplus.in/cdn/shop/files/LW-7129Purple-1_400x.jpg?v=1755497346",
+        "discount": "-60%",
+        "price": "₹ 4,799.00 INR",
+        "mrp": "₹ 1,899.00 INR",
+        "about": "Awesome Purple Silk Weaving Party Wear Lehenga With Jacket"
+      },
+      {
+        "id": 5009,
+        "image": "https://www.ethnicplus.in/cdn/shop/files/Yellow-7_400x.jpg?v=1755502451",
+        "discount": "-75%",
+        "price": "₹ 6,199.00 INR",
+        "mrp": "₹ 1,549.00 INR",
+        "about": "Sweet Yellow Embroidered Georgette Traditional Gown"
+      },
+      {
+        "id": 5010,
+        "image": "https://www.ethnicplus.in/cdn/shop/files/1_1_a23ae1a9-e8f0-4f2d-96d6-2b074e16d033_400x.jpg?v=1755507057",
+        "discount": "-60%",
+        "price": "₹ 6,500.00 INR",
+        "mrp": "₹ 2,599.00 INR",
+        "about": "Tantalizing Navy Blue Georgette Embroidered Festive Anarkali Suit"
+      },
+      {
+        "id": 5011,
+        "image": "https://www.ethnicplus.in/cdn/shop/files/2005ONG_400x.jpg?v=1755506277",
+        "discount": "-60%",
+        "price": "₹ 9,750.00 INR",
+        "mrp": "₹ 3,899.00 INR",
+        "about": "Regal Orange Jacquard Silk Festival Wear Lehenga Choli With Dupatta"
+      },
+      {
+        "id": 5012,
+        "image": "https://www.ethnicplus.in/cdn/shop/files/7028CRMMAIN_400x.jpg?v=1755498126",
+        "discount": "-60%",
+        "price": "₹ 3,249.00 INR",
+        "mrp": "₹ 1,299.00 INR",
+        "about": "Sophisticated Cream Satin Floral Printed Wedding Wear Saree"
+      },
+      {
+        "id": 5013,
+        "image": "https://www.ethnicplus.in/cdn/shop/files/2123-f-_2_400x.jpg?v=1755476757",
+        "discount": "-60%",
+        "price": "₹ 13,250.00 INR",
+        "mrp": "₹ 5,299.00 INR",
+        "about": "Incredible Lavender Thread Work Net Designer Lehenga Choli"
+      },
+      {
+        "id": 5014,
+        "image": "https://www.ethnicplus.in/cdn/shop/files/4D3A4064_400x.jpg?v=1755509506",
+        "discount": "-60%",
+        "price": "₹ 4,599.00 INR",
+        "mrp": "₹ 1,859.00 INR",
+        "about": "Charming Rani Pink Silk Sequins Embroidered Party Wear Saree"
+      },
+      {
+        "id": 5015,
+        "image": "https://www.ethnicplus.in/cdn/shop/files/2025-07-04160615_400x.jpg?v=1755503671",
+        "discount": "-60%",
+        "price": "₹ 5,249.00 INR",
+        "mrp": "₹ 2,099.00 INR",
+        "about": "Gorgeous Orange Silk Diamond Work Wedding Wear Saree With Blouse"
+      },
+      {
+        "id": 5016,
+        "image": "https://www.ethnicplus.in/cdn/shop/files/black_2_e4599db4-8b6e-4452-887f-94a3a1933095_400x.jpg?v=1755502846",
+        "discount": "-60%",
+        "price": "₹ 3,850.00 INR",
+        "mrp": "₹ 1,549.00 INR",
+        "about": "Gorgeous Black Rayon Thread Embroidered Traditional Co-ord Set"
+      },
+      {
+        "id": 5017,
+        "image": "https://www.ethnicplus.in/cdn/shop/files/2025-06-03000000_1_400x.jpg?v=1755498952",
+        "discount": "-60%",
+        "price": "₹ 6,250.00 INR",
+        "mrp": "₹ 2,499.00 INR",
+        "about": "Awesome Blue Sequins Embroidered Reception Wear Lehenga Choli"
+      },
+      {
+        "id": 5018,
+        "image": "https://www.ethnicplus.in/cdn/shop/files/2025-06-03_000000_9__20250705_141407_400x.jpg?v=1755498974",
+        "discount": "-60%",
+        "price": "₹ 6,250.00 INR",
+        "mrp": "₹ 2,449.00 INR",
+        "about": "Tantalizing Purple Silk Sequins Lehenga Choli With Dupatta"
+      },
+      {
+        "id": 5019,
+        "image": "https://www.ethnicplus.in/cdn/shop/files/2025CRMMAIN1_400x.jpg?v=1763093071",
+        "discount": "-60%",
+        "price": "₹ 4,849.00 INR",
+        "mrp": "₹ 1,949.00 INR",
+        "about": "Glamorous Cream Zari Weaving Silk Half Saree Lehenga Choli"
+      },
+      {
+        "id": 5020,
+        "image": "https://www.ethnicplus.in/cdn/shop/files/LW-9280Purple-3_400x.jpg?v=1763092988",
+        "discount": "-60%",
+        "price": "₹ 4,849.00 INR",
+        "mrp": "₹ 1,949.00 INR",
+        "about": "Beautiful Purple Zari Embroidered Georgette Gown With Dupatta"
+      },
+      {
+        "id": 5021,
+        "image": "https://www.ethnicplus.in/cdn/shop/files/b_1_274e0d2c-5bcb-4cae-87b4-17ffc32e96d3_400x.jpg?v=1759085736",
+        "discount": "-60%",
+        "price": "₹ 2,849.00 INR",
+        "mrp": "₹ 1,149.00 INR",
+        "about": "Striking White Printed Silk Traditional Saree With Printed Blouse"
+      },
+      {
+        "id": 5022,
+        "image": "https://www.ethnicplus.in/cdn/shop/files/WhatsAppImage2025-08-02at12.30.28_1_400x.jpg?v=1755510152",
+        "discount": "-60%",
+        "price": "₹ 4,350.00 INR",
+        "mrp": "₹ 1,799.00 INR",
+        "about": "Pretty Lavender Chinon Sequins Festival Wear Straight Suit"
+      },
+      {
+        "id": 5023,
+        "image": "https://www.ethnicplus.in/cdn/shop/files/WhatsAppImage2025-08-02at12.30.23_1_400x.jpg?v=1755510129",
+        "discount": "-60%",
+        "price": "₹ 4,350.00 INR",
+        "mrp": "₹ 1,799.00 INR",
+        "about": "Lavishing Black Chinon Thread Embroidered Traditional Straight Suit"
+      },
+      {
+        "id": 5024,
+        "image": "https://www.ethnicplus.in/cdn/shop/files/2025-07-04155721_400x.jpg?v=1755503690",
+        "discount": "-60%",
+        "price": "₹ 5,249.00 INR",
+        "mrp": "₹ 2,099.00 INR",
+        "about": "Glamorous Green Silk Diamond Work Mehendi Wear Saree With Blouse"
+      },
+      {
+        "id": 5025,
+        "image": "https://www.ethnicplus.in/cdn/shop/files/2025-06-12230000_9__20250702_175100_400x.jpg?v=1755497880",
+        "discount": "-60%",
+        "price": "₹ 4,100.00 INR",
+        "mrp": "₹ 1,649.00 INR",
+        "about": "Artistic Purple Gamthi Work Georgette Festival Wear Gown"
+      },
+      {
+        "id": 5026,
+        "image": "https://www.ethnicplus.in/cdn/shop/files/2025-06-12230000_9__20250702_175517_400x.jpg?v=1755497868",
+        "discount": "-60%",
+        "price": "₹ 4,100.00 INR",
+        "mrp": "₹ 1,649.00 INR",
+        "about": "Gorgeous Red Digital Printed Georgette Navratri Wear Gown"
+      },
+      {
+        "id": 5027,
+        "image": "https://www.ethnicplus.in/cdn/shop/files/2025-06-12230000_6_400x.jpg?v=1755497853",
+        "discount": "-60%",
+        "price": "₹ 4,100.00 INR",
+        "mrp": "₹ 1,649.00 INR",
+        "about": "Glamorous Orange Leheriya Print Georgette Traditional Gown"
+      },
+      {
+        "id": 5028,
+        "image": "https://www.ethnicplus.in/cdn/shop/files/ACZ8761_400x.jpg?v=1755497190",
+        "discount": "-60%",
+        "price": "₹ 4,499.00 INR",
+        "mrp": "₹ 1,799.00 INR",
+        "about": "Glamorous Rani Pink Sequins Georgette Saree With Blouse"
+      },
+      {
+        "id": 5029,
+        "image": "https://www.ethnicplus.in/cdn/shop/files/wine_6_eaabd694-0f06-41ea-90bc-d0a5df1856aa_400x.jpg?v=1755501452",
+        "discount": "-60%",
+        "price": "₹ 3,100.00 INR",
+        "mrp": "₹ 1,249.00 INR",
+        "about": "Classy Onion Pink Organza Embroidered Festival Wear Gown With Koti"
+      },
+      {
+        "id": 5030,
+        "image": "https://www.ethnicplus.in/cdn/shop/files/KA-1179Maroon_400x.jpg?v=1755497634",
+        "discount": "-60%",
+        "price": "₹ 3,350.00 INR",
+        "mrp": "₹ 1,349.00 INR",
+        "about": "Mesmerizing Red Georgette Beads Embroidered Traditional Gown"
+      },
+      {
+        "id": 5031,
+        "image": "https://www.ethnicplus.in/cdn/shop/files/kbf-nkb-40mrn_2_400x.jpg?v=1755391630",
+        "discount": "-60%",
+        "price": "₹ 4,750.00 INR",
+        "mrp": "₹ 1,899.00 INR",
+        "about": "Glamorous Maroon Silk Festival Wear Anarkali Suit Pant With Dupatta"
+      },
+      {
+        "id": 5032,
+        "image": "https://www.ethnicplus.in/cdn/shop/files/490_1_400x.jpg?v=1763497696",
+        "discount": "-60%",
+        "price": "₹ 18,349.00 INR",
+        "mrp": "₹ 7,999.00 INR",
+        "about": "Attractive Orange Weaving Work Silk Festive Wear Saree With Blouse"
+      },
+      {
+        "id": 5033,
+        "image": "https://www.ethnicplus.in/cdn/shop/files/482_1_400x.jpg?v=1763093380",
+        "discount": "-60%",
+        "price": "₹ 17,749.00 INR",
+        "mrp": "₹ 7,899.00 INR",
+        "about": "Wonderful Cream Weaving Work Silk Festival Wear Saree With Blouse"
+      },
+      {
+        "id": 5034,
+        "image": "https://www.ethnicplus.in/cdn/shop/files/pnk_1_61e373d6-75a9-4fb7-911c-b4d3d1b4d0c1_400x.jpg?v=1756096876",
+        "discount": "-60%",
+        "price": "₹ 6,500.00 INR",
+        "mrp": "₹ 2,599.00 INR",
+        "about": "Adorable Mehendi Kanchipuram Silk Onam Wear Half Saree Lehenga"
+      },
+      {
+        "id": 5035,
+        "image": "https://www.ethnicplus.in/cdn/shop/files/2007GRNMAIN_400x.jpg?v=1755509155",
+        "discount": "-60%",
+        "price": "₹ 5,850.00 INR",
+        "mrp": "₹ 2,349.00 INR",
+        "about": "Elegant Green Vichitra Silk Zari Weaving Traditional Lehenga Choli"
+      },
+      {
+        "id": 5036,
+        "image": "https://www.ethnicplus.in/cdn/shop/files/328A9429_400x.jpg?v=1755505160",
+        "discount": "-60%",
+        "price": "₹ 4,099.00 INR",
+        "mrp": "₹ 1,649.00 INR",
+        "about": "Chic Aqua Blue Chinon Sequins Embroidered Saree With Blouse"
+      },
+      {
+        "id": 5037,
+        "image": "https://www.ethnicplus.in/cdn/shop/files/page_35_54660849238_o.jpg3_400x.jpg?v=1755504321",
+        "discount": "-60%",
+        "price": "₹ 9,499.00 INR",
+        "mrp": "₹ 3,799.00 INR",
+        "about": "Stylish Mauve Organza Sequins Work Wedding Wear Saree With Blouse"
+      },
+      {
+        "id": 5038,
+        "image": "https://www.ethnicplus.in/cdn/shop/files/page_31_54660951855_o.jpg1_400x.jpg?v=1755504308",
+        "discount": "-60%",
+        "price": "₹ 9,249.00 INR",
+        "mrp": "₹ 3,699.00 INR",
+        "about": "Marvelous Yellow Organza Embroidered Haldi Wear Saree With Blouse"
+      },
+      {
+        "id": 5039,
+        "image": "https://www.ethnicplus.in/cdn/shop/files/WhatsAppImage2025-07-14at14.04.05_400x.jpg?v=1755502708",
+        "discount": "-60%",
+        "price": "₹ 4,849.00 INR",
+        "mrp": "₹ 1,949.00 INR",
+        "about": "Pretty White Organza Sequins Work Party Wear Saree With Blouse"
+      },
+      {
+        "id": 5040,
+        "image": "https://www.ethnicplus.in/cdn/shop/files/LUSMAIN1_400x.jpg?v=1755501999",
+        "discount": "-60%",
+        "price": "₹ 16,100.00 INR",
+        "mrp": "₹ 6,449.00 INR",
+        "about": "Attractive Cream Floral Embroidered Festival Wear Lehenga Choli"
+      },
+      {
+        "id": 5041,
+        "image": "https://www.ethnicplus.in/cdn/shop/files/1_57_400x.jpg?v=1755500867",
+        "discount": "-60%",
+        "price": "₹ 23,000.00 INR",
+        "mrp": "₹ 9,919.00 INR",
+        "about": "Timeless Teal Blue Embroidered Wedding Wear Lehenga Choli With Dupatta"
+      },
+      {
+        "id": 5042,
+        "image": "https://www.ethnicplus.in/cdn/shop/files/TF-55_3_400x.jpg?v=1755500757",
+        "discount": "-60%",
+        "price": "₹ 6,500.00 INR",
+        "mrp": "₹ 2,599.00 INR",
+        "about": "Adorable Navy Blue Silk Zari Work Function Wear Lehenga Choli"
+      },
+      {
+        "id": 5043,
+        "image": "https://www.ethnicplus.in/cdn/shop/files/1_17_9582f0f8-0822-4eaa-b38a-b7dadb8abe90_400x.jpg?v=1755500734",
+        "discount": "-60%",
+        "price": "₹ 43,250.00 INR",
+        "mrp": "₹ 17,299.00 INR",
+        "about": "Glamorous Sky Blue Thread Embroidered Bridal Lehenga Choli"
+      },
+      {
+        "id": 5044,
+        "image": "https://www.ethnicplus.in/cdn/shop/files/1404WINMAIN1_ff06195b-b856-4e45-a96c-3f5d208f1299_400x.jpg?v=1755499530",
+        "discount": "-60%",
+        "price": "₹ 5,850.00 INR",
+        "mrp": "₹ 2,349.00 INR",
+        "about": "Rich Wine Silk Sequins Embroidered Lehenga Choli With Dupatta"
+      },
+      {
+        "id": 5045,
+        "image": "https://www.ethnicplus.in/cdn/shop/files/with-logo_54537388779_o_400x.jpg?v=1755498365",
+        "discount": "-60%",
+        "price": "₹ 28,750.00 INR",
+        "mrp": "₹ 11,499.00 INR",
+        "about": "Dazzling Pink Pure Viscose Coding Work Lehenga Choli With Dupatta"
+      },
+      {
+        "id": 5046,
+        "image": "https://www.ethnicplus.in/cdn/shop/files/7028LPIMAIN1_400x.jpg?v=1755498111",
+        "discount": "-60%",
+        "price": "₹ 3,249.00 INR",
+        "mrp": "₹ 1,299.00 INR",
+        "about": "Timeless Light Pink Satin Pearl Work Party Wear Saree With Blouse"
+      },
+      {
+        "id": 5047,
+        "image": "https://www.ethnicplus.in/cdn/shop/files/7028PSTMAIN_400x.jpg?v=1755498091",
+        "discount": "-60%",
+        "price": "₹ 3,249.00 INR",
+        "mrp": "₹ 1,299.00 INR",
+        "about": "Regal Pista Green Floral Printed Satin Saree With Blouse"
+      },
+      {
+        "id": 5048,
+        "image": "https://www.ethnicplus.in/cdn/shop/files/7028PECMAIN_400x.jpg?v=1755498073",
+        "discount": "-60%",
+        "price": "₹ 3,249.00 INR",
+        "mrp": "₹ 1,299.00 INR",
+        "about": "Amazing Peach Satin Floral Printed Event Wear Saree With Blouse"
+      },
+      {
+        "id": 5049,
+        "image": "https://www.ethnicplus.in/cdn/shop/files/2025-06-12230000_5_400x.jpg?v=1755497832",
+        "discount": "-60%",
+        "price": "₹ 4,100.00 INR",
+        "mrp": "₹ 1,649.00 INR",
+        "about": "Impressive Blue Georgette Leheriya Print Festival Wear Gown"
+      },
+      {
+        "id": 5050,
+        "image": "https://www.ethnicplus.in/cdn/shop/files/ACZ8762..._400x.jpg?v=1755497209",
+        "discount": "-60%",
+        "price": "₹ 4,499.00 INR",
+        "mrp": "₹ 1,799.00 INR",
+        "about": "Gorgeous Teal Blue Traditional Leheriya Printed Saree With Blouse"
+      }
+    ]
+  }
+}
